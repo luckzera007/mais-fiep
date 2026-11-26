@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+data/db.json
+data/*.tmp
+.env
+.env*.local
+.vercel
+*.tsbuildinfo
